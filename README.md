@@ -1,4 +1,4 @@
-# DaVinci Resolve Studio 21 on Arch Linux / EndeavourOS with an Intel iGPU (HD 520)
+# DaVinci Resolve Studio 21 on Arch Linux / EndeavourOS with Intel HD 520 (Skylake) — Complete Guide
 
 **Keywords:** DaVinci Resolve Linux, DaVinci Resolve Arch Linux, EndeavourOS, Intel HD Graphics 520, Intel Skylake, Rusticl, OpenCL, Mesa, Wayland, X11, xcb, H.264 export missing, H.265, FFmpeg Encoder Plugin, VAAPI, AUR, Blackmagic Design, Resolve Studio 21.1.1.
 
